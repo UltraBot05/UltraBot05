@@ -30,6 +30,8 @@
 + 3rd-year CS @ PES University, Bengaluru (2028)
 + Security + backend · OpenWISP contributor
 + Head of Programming @ Team Vegavath
++ Origin: flashed, bricked and un-bricked phones long before CS;
++         learned to vet community builds the way I now vet dependencies
 + Building: a honeypot + Wazuh detection lab (in progress)
 + Seeking: summer 2027 / 6-month (from June 2027)
 +          internships in AppSec, backend, infra
