@@ -12,9 +12,6 @@
   <a href="https://linkedin.com/in/adutta05" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://abhigyan-site.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Terminal_Portfolio-00E5FF?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/>
-  </a>
 </div>
 
 <br>
@@ -33,8 +30,7 @@
 + Origin: flashed, bricked and un-bricked phones long before CS;
 +         learned to vet community builds the way I now vet dependencies
 + Building: a honeypot + Wazuh detection lab (in progress)
-+ Seeking: summer 2027 / 6-month (from June 2027)
-+          internships in AppSec, backend, infra
++ Seeking: summer 2027 internships in security, backend and infra
 + Ask me about: Linux, Zsh customization, shell scripting
 + Fun fact: Ayrton Senna stickers on my laptop,
 +           occasional singer 🏎️🎤
@@ -89,6 +85,9 @@
 <h2 align="center">🚩 Capture_The_Flag // Scoreboard</h2>
 
 ```diff
++ RAIT-CTF 2.0 ............... 8th · 11th individually
++ BypassCTF 2026-27 .......... 18th
++ NullCTF 2026 ............... top 25 · round 2
 + SecLeaf Q4 2026 ............ 5th / 370
 + Cryovault 2026 (ISFCR) ..... finalist · team lead
 ```
